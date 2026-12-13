@@ -116,10 +116,12 @@ Technology Used: React Native, Expo, Firebase
 Website: https://www.mybashbuddy.com/
 
 Kalanabha Logistics
-Technology Used: React, Firebase
-• A logistics and transport management platform focused on operational workflow and business
-  efficiency, with optimized navigation and API synchronization.
-Website: https://kalanabhalogistics.in/
+Technology Used: React Native, NestJS, PostgreSQL/PostGIS, Redis, Razorpay
+• End-to-end parcel delivery & house-shifting platform: a React Native customer/driver app, a NestJS
+  backend, and an admin ops dashboard, deployed on a self-managed VPS.
+• Built OTP-verified pickup/delivery, live GPS tracking, Razorpay payments, driver payouts, and
+  dispute/insurance-claim workflows.
+Website: https://kalanabhalogistics.com/ | APK: https://kalanabhalogistics.com/downloads/kalanabha.apk
 
 EDUCATION
 Bachelor of Technology (B.Tech) in Computer Science & Engineering (AI & ML)
