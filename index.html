@@ -325,7 +325,10 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 
 /* SKILLS */
 #skills{background:linear-gradient(180deg,transparent,rgba(255,45,120,0.02),transparent)}
-.skills-container{display:flex;flex-direction:column;gap:2px}
+.sector-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:42px 0 18px}.sector-heading h3{font-size:22px;letter-spacing:-.5px}.sector-heading p{font-size:13px;color:rgba(255,255,255,.5)}
+.sector-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:45px}.sector-card{display:flex;flex-direction:column;gap:10px;min-height:145px;padding:20px;border:1px solid var(--border);border-radius:16px;background:var(--glass);color:inherit;text-decoration:none;transition:transform .25s,border-color .25s,background .25s}.sector-card:hover,.sector-card:focus-visible{transform:translateY(-4px);border-color:var(--p1);background:rgba(184,255,79,.05)}.sector-icon{font-size:24px}.sector-card strong{font-size:15px}.sector-card small{font-size:12px;line-height:1.5;color:rgba(255,255,255,.55)}
+@media(max-width:800px){.sector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.sector-card{padding:16px}.sector-heading{display:block}.sector-heading p{margin-top:8px}}
+.skills-container{display:flex;flex-direction:column;gap:8px}
 .skill-row{
   display:grid;grid-template-columns:180px 1fr auto;align-items:center;gap:32px;
   padding:26px 30px;background:var(--glass);border:1px solid var(--border);border-radius:14px;
@@ -386,6 +389,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .card-title{font-size:23px;font-weight:700;letter-spacing:-0.5px;margin-bottom:12px;transition:color 0.3s}
 .project-card:hover .card-title{color:var(--card-accent,var(--p1))}
 .card-desc{font-size:13.5px;color:rgba(255,255,255,0.4);line-height:1.7;margin-bottom:20px}
+.card-highlights{display:grid;gap:9px;margin:0 0 20px;padding:0;list-style:none}.card-highlights li{font-size:13px;line-height:1.6;color:rgba(255,255,255,0.62);padding-left:18px;position:relative}.card-highlights li::before{content:"✦";position:absolute;left:0;color:var(--card-accent,var(--p1))}.card-highlights strong{color:rgba(255,255,255,0.88);font-weight:600}
 .card-tags{display:flex;flex-wrap:wrap;gap:6px}
 .card-tag{font-family:'Fragment Mono',monospace;font-size:9px;padding:4px 10px;border-radius:99px;border:1px solid rgba(255,255,255,0.08);color:rgba(255,255,255,0.3);letter-spacing:1px}
 .card-arrow{position:absolute;top:28px;right:28px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.04);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;color:rgba(255,255,255,0.3);transition:all 0.4s cubic-bezier(0.23,1,0.32,1)}
@@ -395,6 +399,14 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .card-link:hover{background:var(--card-accent,var(--p1));color:#000;border-color:transparent;transform:translateY(-3px) scale(1.04);box-shadow:0 10px 24px rgba(0,0,0,0.35)}
 .card-link:active{transform:translateY(-1px) scale(0.98);transition-duration:.15s}
 .filter-btn:active{transform:scale(0.96);transition-duration:.15s}
+
+
+/* Refined portfolio sections */
+.sector-card{min-height:118px;justify-content:center;gap:8px;border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015))}.sector-card strong{font-size:16px;letter-spacing:-.2px}.sector-card small{color:rgba(255,255,255,.58)}
+.skill-row{grid-template-columns:170px 1fr;padding:24px 28px;border-radius:12px}.skill-row-name{color:rgba(255,255,255,.62)}
+.exp-timeline{gap:10px}.exp-card{border-radius:14px;background:linear-gradient(120deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}.exp-card-header{padding:26px 30px}.exp-period-text{color:rgba(255,255,255,.52)}.exp-card-body-inner p{color:rgba(255,255,255,.62)}
+.projects-grid{gap:14px}.project-card{border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}.card-label{color:var(--card-accent,var(--p1));letter-spacing:2px;line-height:1.6}.card-desc{color:rgba(255,255,255,.62)}.card-tag{color:rgba(255,255,255,.55)}.filter-btn{letter-spacing:.8px;color:rgba(255,255,255,.65)}
+@media(max-width:600px){.skill-row{grid-template-columns:1fr;gap:14px;padding:20px}.exp-card-header{padding:22px}.exp-card-body-inner{padding-left:22px;padding-right:22px}}
 
 /* NEARDEALS CASE STUDY */
 #neardeals{background:linear-gradient(180deg,transparent,rgba(184,255,79,0.03),transparent)}
@@ -584,7 +596,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
   </div>
   <div class="nav-right">
     <div class="nav-status"><div class="status-dot"></div>Available for work</div>
-    <a href="resume.pdf" download class="nav-resume">↓ Resume</a>
+    <a href="Harsha_FullStackDeveloper.pdf" download class="nav-resume">↓ Resume</a>
     <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
@@ -601,7 +613,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
   <a href="#experience">Work</a>
   <a href="/articles">Articles</a>
   <a href="#contact">Contact</a>
-  <a href="resume.pdf" download>↓ Resume</a>
+  <a href="Harsha_FullStackDeveloper.pdf" download>↓ Resume</a>
 </div>
 
 <main id="main">
@@ -638,7 +650,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
         <p class="hero-desc">Focused on architecture, performance, and developer experience — code that stays maintainable as it scales.</p>
         <div class="hero-btns">
           <a href="#projects" class="btn btn-primary">View projects →</a>
-          <a href="resume.pdf" download class="btn btn-ghost">↓ Download Resume</a>
+          <a href="Harsha_FullStackDeveloper.pdf" download class="btn btn-ghost">↓ Download Resume</a>
           <a href="https://github.com/HarshaJrDev/OpenOTA" target="_blank" rel="noopener" class="btn btn-ghost">⌥ OpenOTA (Open Source)</a>
         </div>
         <div class="hero-social" aria-label="Social links">
@@ -696,7 +708,19 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
 <section id="skills" aria-labelledby="skills-title">
   <div class="s-label reveal">What I use</div>
   <h2 class="s-title reveal delay-1" id="skills-title">Technical Expertise</h2>
-  <p class="s-intro reveal delay-1">Grouped the way a production system is layered — from what a user taps to where the data lives.</p>
+  <p class="s-intro reveal delay-1">The industries I have built for, and the technologies I use to bring products to life.</p>
+  <div class="sector-heading reveal"><h3>Industries &amp; sectors</h3><p>A look at the products and teams I have supported</p></div>
+  <div class="sector-grid reveal">
+    <a class="sector-card" href="#projects"><strong>Social &amp; Networking</strong><small>Professional connections · HubbleMeet</small></a>
+    <a class="sector-card" href="#projects"><strong>Healthcare</strong><small>Telehealth &amp; hospital management · Dandar Health, Quantum Scalpel</small></a>
+    <a class="sector-card" href="#projects"><strong>Logistics &amp; Transport</strong><small>Delivery, tracking &amp; routing · Kalanabha, Donor Driver</small></a>
+    <a class="sector-card" href="#projects"><strong>Commerce &amp; Retail</strong><small>Local discovery &amp; e-commerce · NearDeals, Divinescentss</small></a>
+    <a class="sector-card" href="#projects"><strong>Automotive</strong><small>Dealer management &amp; analytics · Extrac</small></a>
+    <a class="sector-card" href="#projects"><strong>Field Operations</strong><small>Visit planning &amp; live tracking · TEGeo</small></a>
+    <a class="sector-card" href="#projects"><strong>Events &amp; Services</strong><small>Mobile experiences · My Bash Buddy</small></a>
+    <a class="sector-card" href="#opensource"><strong>Developer Tools</strong><small>Open-source release tooling · OpenOTA</small></a>
+  </div>
+  <div class="sector-heading reveal"><h3>Tools &amp; capabilities</h3><p>From mobile interfaces to backend systems</p></div>
   <div class="skills-container reveal delay-2">
     <div class="skill-row" style="--row-color:var(--p1)">
       <div class="skill-row-name">Frontend</div>
@@ -707,7 +731,6 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
         <span class="chip" style="--chip-color:var(--p1)">Redux</span>
         <span class="chip" style="--chip-color:var(--p1)">Zustand</span>
       </div>
-      <div class="skill-row-icon">🖥️</div>
     </div>
     <div class="skill-row" style="--row-color:var(--p3)">
       <div class="skill-row-name">Mobile</div>
@@ -718,26 +741,26 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
         <span class="chip" style="--chip-color:var(--p3)">Xcode</span>
         <span class="chip" style="--chip-color:var(--p3)">Play Console / App Store Connect</span>
       </div>
-      <div class="skill-row-icon">📱</div>
     </div>
     <div class="skill-row" style="--row-color:var(--p2)">
       <div class="skill-row-name">Backend</div>
       <div class="skill-chips">
         <span class="chip" style="--chip-color:var(--p2)">Node.js</span>
+        <span class="chip" style="--chip-color:var(--p2)">NestJS</span>
+        <span class="chip" style="--chip-color:var(--p2)">ASP.NET Web API / C#</span>
         <span class="chip" style="--chip-color:var(--p2)">Express</span>
         <span class="chip" style="--chip-color:var(--p2)">REST APIs</span>
         <span class="chip" style="--chip-color:var(--p2)">System Design</span>
       </div>
-      <div class="skill-row-icon">⚙️</div>
     </div>
     <div class="skill-row" style="--row-color:var(--p4)">
       <div class="skill-row-name">Database</div>
       <div class="skill-chips">
-        <span class="chip" style="--chip-color:var(--p4)">PostgreSQL</span>
+        <span class="chip" style="--chip-color:var(--p4)">PostgreSQL / PostGIS</span>
+        <span class="chip" style="--chip-color:var(--p4)">Oracle PL/SQL</span>
         <span class="chip" style="--chip-color:var(--p4)">MongoDB</span>
         <span class="chip" style="--chip-color:var(--p4)">Redis</span>
       </div>
-      <div class="skill-row-icon">🗄️</div>
     </div>
     <div class="skill-row" style="--row-color:#ff6b35">
       <div class="skill-row-name">Cloud &amp; DevOps</div>
@@ -747,7 +770,6 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
         <span class="chip" style="--chip-color:#ff6b35">CI/CD</span>
         <span class="chip" style="--chip-color:#ff6b35">Firebase</span>
       </div>
-      <div class="skill-row-icon">☁️</div>
     </div>
     <div class="skill-row" style="--row-color:#ff9500">
       <div class="skill-row-name">Architecture</div>
@@ -757,7 +779,6 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
         <span class="chip" style="--chip-color:#ff9500">Scalability</span>
         <span class="chip" style="--chip-color:#ff9500">Crashlytics / Analytics</span>
       </div>
-      <div class="skill-row-icon">🏗️</div>
     </div>
   </div>
 </section>
@@ -785,6 +806,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
 <section id="experience" aria-labelledby="exp-title">
   <div class="s-label reveal">Career</div>
   <h2 class="s-title reveal delay-1" id="exp-title">Experience</h2>
+  <p class="s-intro reveal delay-1">The teams and clients I have worked with, from mobile development to product delivery.</p>
 
   <div class="exp-timeline reveal delay-2">
 
@@ -921,8 +943,8 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
 
 <section id="projects" aria-labelledby="projects-title">
   <div class="s-label reveal">Portfolio</div>
-  <h2 class="s-title reveal delay-1" id="projects-title">Featured Projects</h2>
-  <p class="s-intro reveal delay-1">Production apps and platforms — mobile, web, backend, and open source.</p>
+  <h2 class="s-title reveal delay-1" id="projects-title">Selected Work</h2>
+  <p class="s-intro reveal delay-1">Production apps and platforms across healthcare, logistics, commerce, analytics, field operations, and developer tools.</p>
 
   <div class="filter-row reveal delay-1" role="group" aria-label="Filter projects by category">
     <button class="filter-btn active" data-filter="all">All</button>
@@ -931,58 +953,18 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
     <button class="filter-btn" data-filter="backend">Backend</button>
     <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
     <button class="filter-btn" data-filter="opensource">Open Source</button>
+    <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+    <button class="filter-btn" data-filter="logistics">Logistics</button>
+    <button class="filter-btn" data-filter="commerce">Commerce</button>
+    <button class="filter-btn" data-filter="automotive">Automotive</button>
+    <button class="filter-btn" data-filter="field-operations">Field Operations</button>
   </div>
 
   <div class="projects-grid" id="projectsGrid">
 
-    <div class="project-card featured reveal" data-tags="mobile fullstack" style="--card-glow:rgba(184,255,79,0.08);--card-accent:var(--p1)">
+    <div class="project-card featured reveal delay-2" data-tags="commerce mobile fullstack backend" style="--card-glow:rgba(184,255,79,0.1);--card-accent:var(--p1)">
       <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Mobile · Live on Play Store &amp; App Store</div>
-      <div class="card-title">HubbleMeet</div>
-      <div class="card-desc">Professional networking app enabling one-to-one connections through QR-based digital business cards and 30–60 second pitch videos — real-time media handling on a React Native + Firebase stack.</div>
-      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Redux</span><span class="card-tag">Node.js</span></div>
-      <div class="card-links">
-        <a href="https://play.google.com/store/apps/details?id=com.hubble.app" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
-        <a href="https://apps.apple.com/in/app/hubblemeet/id6752544354" target="_blank" rel="noopener" class="card-link">🍎 App Store</a>
-      </div>
-    </div>
-
-    <div class="project-card reveal delay-1" data-tags="mobile" style="--card-glow:rgba(255,45,120,0.08);--card-accent:var(--p2)">
-      <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Health · Live on Play Store &amp; App Store</div>
-      <div class="card-title">Dandar Health</div>
-      <div class="card-desc">All-in-one health companion app to book doctor appointments, consult online via video, and order medicines.</div>
-      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Video SDK</span><span class="card-tag">Auth</span></div>
-      <div class="card-links">
-        <a href="https://play.google.com/store/apps/details?id=com.dandarpatient&hl=en_IN" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
-        <a href="https://apps.apple.com/in/app/dandar-health-doc/id6745950306" target="_blank" rel="noopener" class="card-link">🍎 App Store</a>
-      </div>
-    </div>
-
-    <div class="project-card reveal delay-1" data-tags="mobile" style="--card-glow:rgba(0,229,255,0.08);--card-accent:var(--p3)">
-      <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Mobile · Live on Play Store &amp; App Store</div>
-      <div class="card-title">My Bash Buddy</div>
-      <div class="card-desc">A cross-platform companion app delivering a clean, polished user experience — built end-to-end and shipped to both Android &amp; iOS.</div>
-      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Expo</span></div>
-      <div class="card-links">
-        <a href="https://play.google.com/store/apps/details?id=com.thebashbuddyuser" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
-        <a href="https://apps.apple.com/ae/app/my-bash-buddy/id6752379855" target="_blank" rel="noopener" class="card-link">🍎 App Store</a>
-      </div>
-    </div>
-
-    <div class="project-card reveal delay-2" data-tags="mobile" style="--card-glow:rgba(255,184,0,0.08);--card-accent:var(--p4)">
-      <div class="card-arrow" aria-hidden="true">↗</div>
-      <span class="card-emoji">🚚</span>
-      <div class="card-label">Transport</div>
-      <div class="card-title">Donor Driver App</div>
-      <div class="card-desc">Logistics &amp; routing platform with real-time navigation for drivers.</div>
-      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">MapBox SDK</span><span class="card-tag">Expo</span></div>
-    </div>
-
-    <div class="project-card featured reveal delay-2" data-tags="mobile fullstack backend" style="--card-glow:rgba(184,255,79,0.1);--card-accent:var(--p1)">
-      <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Commerce Platform · In Production</div>
+      <div class="card-label">Local Commerce · In Production</div>
       <div class="card-title">NearDeals</div>
       <div class="card-desc">Android app + backend for local shop &amp; dealer discovery — categories, catalog, and location/distance-based store experience for single dealers and chain dealers. Full case study below.</div>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Node.js</span><span class="card-tag">Express</span><span class="card-tag">MongoDB</span></div>
@@ -994,7 +976,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
 
     <div class="project-card reveal delay-2" data-tags="opensource mobile" style="--card-glow:rgba(0,229,255,0.1);--card-accent:var(--p3)">
       <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Open Source · React Native Tooling</div>
+      <div class="card-label">Developer Tools · Open Source</div>
       <div class="card-title">OpenOTA</div>
       <div class="card-desc">Open-source over-the-air update system for React Native — release channels, rollback, and a developer-friendly deployment workflow.</div>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Node.js</span><span class="card-tag">Open Source</span></div>
@@ -1004,21 +986,105 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       </div>
     </div>
 
-    <div class="project-card featured reveal" data-tags="mobile fullstack backend" style="--card-glow:rgba(255,117,24,0.1);--card-accent:var(--p4)">
+    <div class="project-card featured reveal" data-tags="logistics mobile fullstack backend" style="--card-glow:rgba(255,117,24,0.1);--card-accent:var(--p4)">
       <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Logistics Platform · Mobile + Backend + Admin</div>
+      <div class="card-label">Logistics · Mobile + Backend + Admin</div>
       <div class="card-title">Kalanabha</div>
       <div class="card-desc">End-to-end parcel delivery &amp; house-shifting platform — a React Native customer/driver app, a NestJS backend with PostgreSQL/PostGIS and Redis, and an admin ops dashboard. OTP-verified pickup/delivery, live GPS tracking, Razorpay payments, driver payouts, and dispute/insurance-claim workflows, deployed on a self-managed VPS.</div>
-      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">NestJS</span><span class="card-tag">PostgreSQL</span><span class="card-tag">Redis</span><span class="card-tag">Razorpay</span></div>
+      <ul class="card-highlights"><li><strong>CI/CD:</strong> automated pipeline to upload Android App Bundle (AAB) files.</li><li><strong>Operations:</strong> live tracking, payments, driver payouts, and claims.</li></ul>
+      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">NestJS</span><span class="card-tag">PostgreSQL</span><span class="card-tag">Redis</span><span class="card-tag">Razorpay</span><span class="card-tag">CI/CD</span></div>
       <div class="card-links">
         <a href="https://kalanabhalogistics.com/" target="_blank" rel="noopener" class="card-link">↗ Visit Site</a>
         <a href="https://kalanabhalogistics.com/downloads/kalanabha.apk" class="card-link">⬇ Download APK</a>
       </div>
     </div>
 
-    <div class="project-card reveal delay-1" data-tags="web" style="--card-glow:rgba(255,45,120,0.08);--card-accent:var(--p2)">
+    <div class="project-card featured reveal" data-tags="healthcare backend" style="--card-glow:rgba(255,45,120,0.08);--card-accent:var(--p2)">
+      <div class="card-label">Healthcare · Hospital Management</div>
+      <div class="card-title">Quantum Scalpel</div>
+      <div class="card-desc">A multi-tenant hospital platform bringing clinical workflows, administration, payments, and AI services together behind one API gateway.</div>
+      <ul class="card-highlights">
+        <li><strong>Multi-tenant access control:</strong> hospital and branch isolation, multiple roles, and screen- and action-level permissions.</li>
+        <li>Patient journey from scheduling and consultations to prescriptions, OTP-verified admissions, and bed allocation.</li>
+        <li><strong>ABHA / ABDM integration:</strong> health ID linking, consent-based record sharing, and scan-and-share registration.</li>
+        <li>AI case and lab summaries with usage and cost tracking, plus a multi-gateway payment layer.</li>
+      </ul>
+      <div class="card-tags"><span class="card-tag">Microservices</span><span class="card-tag">Multi-Tenant</span><span class="card-tag">ABDM</span><span class="card-tag">AI</span><span class="card-tag">Payments</span></div>
+      <div class="card-links"><a href="#quantum-case" class="card-link">Explore case study →</a></div>
+    </div>
+
+    <div class="project-card featured reveal" data-tags="automotive backend" style="--card-glow:rgba(0,229,255,0.08);--card-accent:var(--p3)">
+      <div class="card-label">Automotive · Dealer Analytics</div>
+      <div class="card-title">Extrac</div>
+      <div class="card-desc">Dealer management analytics platform connecting ASP.NET Web APIs to Oracle stored procedures for sales and exchange reporting.</div>
+      <ul class="card-highlights">
+        <li><strong>24 business metrics across 10 time periods</strong>, with dealer, channel, geography, model, and fuel filters.</li>
+        <li>Built typed POST request contracts and a configurable mapping layer for frontend-ready codes and labels.</li>
+        <li>Integrated PL/SQL ref cursors with ODP.NET and resolved parameter and filter issues using application logs.</li>
+      </ul>
+      <div class="card-tags"><span class="card-tag">ASP.NET Web API</span><span class="card-tag">C#</span><span class="card-tag">Oracle PL/SQL</span><span class="card-tag">ODP.NET</span></div>
+    </div>
+
+    <div class="project-card featured reveal" data-tags="field-operations backend" style="--card-glow:rgba(255,184,0,0.08);--card-accent:var(--p4)">
+      <div class="card-label">Field Operations · Live Tracking</div>
+      <div class="card-title">TEGeo</div>
+      <div class="card-desc">A field visit planning and tracking platform built as five independent services for authentication, organisation, visits, tracking, and notifications.</div>
+      <ul class="card-highlights">
+        <li><strong>Role-based hierarchy:</strong> regional offices, branches, sangams, and executives with team-scoped management and approvals.</li>
+        <li>Automatic check-in and check-out within 100 m, plus real-time alerts for route deviations and unexpected stops.</li>
+        <li>Multi-stop planning and approval workflows, with location verification within 150 m before completing a stop.</li>
+        <li>Attendance, planned-versus-actual travel analytics, idle time, and fuel cost reporting.</li>
+      </ul>
+      <div class="card-tags"><span class="card-tag">Microservices</span><span class="card-tag">Geofencing</span><span class="card-tag">Live Tracking</span><span class="card-tag">Analytics</span></div>
+    </div>
+
+    <div class="project-card featured reveal" data-tags="mobile fullstack" style="--card-glow:rgba(184,255,79,0.08);--card-accent:var(--p1)">
       <div class="card-arrow" aria-hidden="true">↗</div>
-      <div class="card-label">Web · E-Commerce</div>
+      <div class="card-label">Professional Networking · Mobile</div>
+      <div class="card-title">HubbleMeet</div>
+      <div class="card-desc">Professional networking app enabling one-to-one connections through QR-based digital business cards and 30–60 second pitch videos — real-time media handling on a React Native + Firebase stack.</div>
+      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Redux</span><span class="card-tag">Node.js</span></div>
+      <div class="card-links">
+        <a href="https://play.google.com/store/apps/details?id=com.hubble.app" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
+        <a href="https://apps.apple.com/in/app/hubblemeet/id6752544354" target="_blank" rel="noopener" class="card-link">🍎 App Store</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-1" data-tags="healthcare mobile" style="--card-glow:rgba(255,45,120,0.08);--card-accent:var(--p2)">
+      <div class="card-arrow" aria-hidden="true">↗</div>
+      <div class="card-label">Healthcare · Mobile</div>
+      <div class="card-title">Dandar Health</div>
+      <div class="card-desc">All-in-one health companion app to book doctor appointments, consult online via video, and order medicines.</div>
+      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Video SDK</span><span class="card-tag">Auth</span></div>
+      <div class="card-links">
+        <a href="https://play.google.com/store/apps/details?id=com.dandarpatient&hl=en_IN" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
+        <a href="https://apps.apple.com/in/app/dandar-health-doc/id6745950306" target="_blank" rel="noopener" class="card-link">🍎 App Store</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-1" data-tags="mobile" style="--card-glow:rgba(0,229,255,0.08);--card-accent:var(--p3)">
+      <div class="card-arrow" aria-hidden="true">↗</div>
+      <div class="card-label">Events · Mobile</div>
+      <div class="card-title">My Bash Buddy</div>
+      <div class="card-desc">A cross-platform companion app delivering a clean, polished user experience — built end-to-end and shipped to both Android &amp; iOS.</div>
+      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Expo</span></div>
+      <div class="card-links">
+        <a href="https://play.google.com/store/apps/details?id=com.thebashbuddyuser" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
+        <a href="https://apps.apple.com/ae/app/my-bash-buddy/id6752379855" target="_blank" rel="noopener" class="card-link">🍎 App Store</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-2" data-tags="logistics mobile" style="--card-glow:rgba(255,184,0,0.08);--card-accent:var(--p4)">
+      <div class="card-arrow" aria-hidden="true">↗</div>
+      <div class="card-label">Transport · Mobile</div>
+      <div class="card-title">Donor Driver App</div>
+      <div class="card-desc">Logistics &amp; routing platform with real-time navigation for drivers.</div>
+      <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">MapBox SDK</span><span class="card-tag">Expo</span></div>
+    </div>
+
+    <div class="project-card reveal delay-1" data-tags="commerce web" style="--card-glow:rgba(255,45,120,0.08);--card-accent:var(--p2)">
+      <div class="card-arrow" aria-hidden="true">↗</div>
+      <div class="card-label">E-Commerce · Web</div>
       <div class="card-title">Divinescentss</div>
       <div class="card-desc">An e-commerce storefront for handmade &amp; DIY products with a clean, conversion-focused shopping experience.</div>
       <div class="card-tags"><span class="card-tag">React</span><span class="card-tag">Vercel</span></div>
@@ -1027,6 +1093,18 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       </div>
     </div>
 
+  </div>
+</section>
+
+<section id="quantum-case" aria-labelledby="quantum-case-title">
+  <div class="s-label reveal">Case Study · Healthcare</div>
+  <h2 class="s-title reveal delay-1" id="quantum-case-title">Quantum Scalpel</h2>
+  <p class="s-intro reveal delay-1">A multi-tenant hospital platform connecting clinical workflows, administration, and digital health services.</p>
+  <div class="case-feature-grid reveal delay-2">
+    <div class="case-feature"><div class="case-feature-t">The challenge</div><div class="case-feature-d">Support the patient journey across hospitals and branches while keeping each organisation's data separate and access appropriate to each staff member.</div></div>
+    <div class="case-feature"><div class="case-feature-t">My contribution</div><div class="case-feature-d">Designed backend services and built access controls, patient workflows, ABHA/ABDM integration, AI summaries, and payment integrations.</div></div>
+    <div class="case-feature"><div class="case-feature-t">Architecture decision</div><div class="case-feature-d">Separated appointments, administration, lab, pharmacy, payments, authentication, and AI behind one API gateway, with a request ID to trace each request.</div></div>
+    <div class="case-feature"><div class="case-feature-t">Workflow in practice</div><div class="case-feature-d">Patients can move from scheduling and consultation through prescriptions and admission, with OTP verification and bed allocation. Health records can be shared by consent.</div></div>
   </div>
 </section>
 
@@ -1177,7 +1255,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
     <a href="tel:+918712900170" class="contact-pill pink">📞 +91 8712900170</a>
     <a href="https://www.linkedin.com/in/ravuri-harshavardhan-52220726b/" target="_blank" rel="noopener" class="contact-pill blue">in LinkedIn</a>
     <a href="https://github.com/HarshaJrDev" target="_blank" rel="noopener" class="contact-pill">⌥ GitHub</a>
-    <a href="resume.pdf" download class="contact-pill">↓ Download Resume</a>
+    <a href="Harsha_FullStackDeveloper.pdf" download class="contact-pill">↓ Download Resume</a>
   </div>
   <p class="reveal delay-3" style="color:rgba(255,255,255,0.2);font-family:'Fragment Mono',monospace;font-size:11px;letter-spacing:3px">HYDERABAD, INDIA · OPEN TO REMOTE</p>
 </section>
