@@ -367,13 +367,16 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .exp-card-body-inner p{font-size:14px;line-height:1.7;color:rgba(255,255,255,0.45)}
 
 /* FILTERS */
-.filter-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+#projects .s-intro{margin-bottom:28px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .filter-btn{font-family:'Fragment Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:10px 20px;border-radius:99px;border:1px solid var(--border);background:var(--glass);color:rgba(255,255,255,0.5);cursor:pointer;transition:all .3s}
 .filter-btn:hover{border-color:rgba(255,255,255,0.25);color:var(--fg)}
 .filter-btn.active{background:var(--p1);color:#000;border-color:var(--p1)}
 
 /* PROJECTS */
-.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.projects-grid.masonry-ready{grid-auto-rows:4px;row-gap:12px}
+.projects-grid.masonry-ready .project-card{grid-column:auto;align-self:start}
 .project-card{
   background:var(--glass);border:1px solid var(--border);border-radius:20px;padding:32px;
   transition:all 0.5s cubic-bezier(0.23,1,0.32,1);position:relative;overflow:hidden;
@@ -381,7 +384,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .project-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),var(--card-glow,rgba(184,255,79,0.08)),transparent 60%);opacity:0;transition:opacity 0.4s}
 .project-card:hover::before{opacity:1}
 .project-card:hover{border-color:rgba(255,255,255,0.15);transform:translateY(-6px)}
-.project-card.featured{grid-column:span 2}
+.project-card.featured{grid-column:auto}
 .project-card.hidden-card{display:none}
 .card-emoji{font-size:34px;margin-bottom:18px;display:block;transition:transform 0.4s}
 .project-card:hover .card-emoji{transform:scale(1.15) rotate(-4deg)}
@@ -407,7 +410,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .skill-row{grid-template-columns:170px 1fr;padding:24px 28px;border-radius:12px}.skill-row-name{color:rgba(255,255,255,.62)}
 .exp-timeline{gap:10px}.exp-card{border-radius:14px;background:linear-gradient(120deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}.exp-card-header{padding:26px 30px}.exp-period-text{color:rgba(255,255,255,.52)}.exp-card-body-inner p{color:rgba(255,255,255,.78)}
 .projects-grid{gap:14px}.project-card{border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}.card-label{color:var(--card-accent,var(--p1));letter-spacing:2px;line-height:1.6}.card-desc{color:rgba(255,255,255,.78)}.card-tag{color:rgba(255,255,255,.72)}.filter-btn{letter-spacing:.8px;color:rgba(255,255,255,.65)}
-@media(max-width:600px){.skill-row{grid-template-columns:1fr;gap:14px;padding:20px}.exp-card-header{padding:22px}.exp-card-body-inner{padding-left:22px;padding-right:22px}}
+@media(max-width:600px){.filter-row{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;padding-bottom:8px}.filter-row .filter-btn{flex:0 0 auto;white-space:nowrap}.skill-row{grid-template-columns:1fr;gap:14px;padding:20px}.exp-card-header{padding:22px}.exp-card-body-inner{padding-left:22px;padding-right:22px}}
 
 /* NEARDEALS CASE STUDY */
 #neardeals{background:linear-gradient(180deg,transparent,rgba(184,255,79,0.03),transparent)}
@@ -505,6 +508,9 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
 .reveal{opacity:1;transform:none}
 .js-ready .reveal{opacity:0;transform:translateY(32px);transition:opacity 0.8s var(--ease),transform 0.8s var(--ease)}
 .reveal.in{opacity:1;transform:translateY(0)}
+/* Keep card positions stable while scroll reveal changes their opacity. */
+.js-ready .project-card.reveal{transform:none}
+.js-ready .project-card.reveal.in:hover{transform:translateY(-6px)}
 .delay-1{transition-delay:0.08s}
 .delay-2{transition-delay:0.16s}
 .delay-3{transition-delay:0.24s}
@@ -531,7 +537,9 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
   .skill-row{grid-template-columns:1fr;gap:12px}
   .skill-row-icon{display:none}
   .projects-grid{grid-template-columns:1fr}
-  .project-card.featured{grid-column:span 1}
+  .projects-grid.masonry-ready{grid-auto-rows:auto;row-gap:14px}
+  .projects-grid.masonry-ready .project-card{grid-row-end:auto !important}
+  .project-card.featured{grid-column:auto}
   .case-header{flex-direction:column}
   footer{flex-direction:column;text-align:center}
   .contact-giant{letter-spacing:-2px}
@@ -948,17 +956,17 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
   <p class="s-intro reveal delay-1">Production apps and platforms across healthcare, logistics, commerce, analytics, field operations, and developer tools.</p>
 
   <div class="filter-row reveal delay-1" role="group" aria-label="Filter projects by category">
-    <button class="filter-btn active" data-filter="all">All</button>
-    <button class="filter-btn" data-filter="mobile">Mobile</button>
-    <button class="filter-btn" data-filter="web">Web</button>
-    <button class="filter-btn" data-filter="backend">Backend</button>
-    <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
-    <button class="filter-btn" data-filter="opensource">Open Source</button>
-    <button class="filter-btn" data-filter="healthcare">Healthcare</button>
-    <button class="filter-btn" data-filter="logistics">Logistics</button>
-    <button class="filter-btn" data-filter="commerce">Commerce</button>
-    <button class="filter-btn" data-filter="automotive">Automotive</button>
-    <button class="filter-btn" data-filter="field-operations">Field Operations</button>
+    <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="mobile">Mobile</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="web">Web</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="backend">Backend</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="fullstack">Full-Stack</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="opensource">Open Source</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="healthcare">Healthcare</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="logistics">Logistics</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="commerce">Commerce</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="automotive">Automotive</button>
+    <button class="filter-btn" aria-pressed="false" data-filter="field-operations">Field Operations</button>
   </div>
 
   <div class="projects-grid" id="projectsGrid">
@@ -1504,16 +1512,49 @@ window.addEventListener('resize', () => {
 
 // PROJECT FILTERS
 const filterBtns = document.querySelectorAll('.filter-btn');
+const projectsGrid = document.getElementById('projectsGrid');
 const projectCards = document.querySelectorAll('#projectsGrid .project-card');
+
+// Fit each card to its content while keeping the original reading and tab order.
+// Without JS (or ResizeObserver) the regular responsive grid remains usable.
+let layoutProjects = () => {};
+if (projectsGrid && 'ResizeObserver' in window) {
+  let scheduled = false;
+  layoutProjects = () => {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(() => {
+      scheduled = false;
+      if (window.matchMedia('(max-width: 900px)').matches) return;
+      const style = getComputedStyle(projectsGrid);
+      const unit = parseFloat(style.gridAutoRows);
+      const gap = parseFloat(style.rowGap);
+      if (!Number.isFinite(unit) || !Number.isFinite(gap)) return;
+      projectCards.forEach(card => {
+        if (card.classList.contains('hidden-card')) return;
+        const span = Math.ceil((card.offsetHeight + gap) / (unit + gap));
+        if (card.style.gridRowEnd !== `span ${span}`) card.style.gridRowEnd = `span ${span}`;
+      });
+    });
+  };
+  projectsGrid.classList.add('masonry-ready');
+  const projectSizeObserver = new ResizeObserver(layoutProjects);
+  projectCards.forEach(card => projectSizeObserver.observe(card));
+  window.addEventListener('resize', layoutProjects);
+  if (document.fonts) document.fonts.ready.then(layoutProjects);
+  layoutProjects();
+}
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
+    filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
     btn.classList.add('active');
+    btn.setAttribute('aria-pressed', 'true');
     const filter = btn.dataset.filter;
     projectCards.forEach(card => {
-      const show = filter === 'all' || (card.dataset.tags || '').includes(filter);
+      const show = filter === 'all' || (card.dataset.tags || '').split(/\s+/).includes(filter);
       card.classList.toggle('hidden-card', !show);
     });
+    layoutProjects();
   });
 });
 
