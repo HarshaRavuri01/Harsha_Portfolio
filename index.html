@@ -304,7 +304,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .s-label{font-family:'Fragment Mono',monospace;font-size:10px;color:var(--p3);letter-spacing:5px;text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:12px}
 .s-label::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--p3),transparent);max-width:60px}
 .s-title{font-size:clamp(36px,5.5vw,72px);font-weight:700;line-height:1.05;letter-spacing:-2px;margin-bottom:24px;background:linear-gradient(180deg,var(--fg) 0%,var(--fg) 55%,rgba(245,240,255,0.55) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.s-intro{max-width:680px;font-size:17px;line-height:1.8;color:rgba(255,255,255,0.45);margin-bottom:64px;font-weight:400}
+.s-intro{max-width:680px;font-size:17px;line-height:1.8;color:rgba(255,255,255,0.72);margin-bottom:64px;font-weight:400}
 
 /* ABOUT */
 #about{background:linear-gradient(180deg,transparent,rgba(0,229,255,0.02),transparent)}
@@ -321,7 +321,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .stat-card:hover{transform:scale(1.02) translateX(-4px);border-color:rgba(184,255,79,0.3)}
 .stat-card:hover .stat-n{color:var(--p1)}
 .stat-n{font-size:48px;font-weight:700;color:var(--fg);line-height:1;letter-spacing:-2px;transition:color 0.4s}
-.stat-l{font-family:'Fragment Mono',monospace;font-size:10px;color:rgba(255,255,255,0.3);letter-spacing:3px;text-transform:uppercase;margin-top:6px}
+.stat-l{font-family:'Fragment Mono',monospace;font-size:10px;color:rgba(255,255,255,0.7);letter-spacing:3px;text-transform:uppercase;margin-top:6px}
 
 /* SKILLS */
 #skills{background:linear-gradient(180deg,transparent,rgba(255,45,120,0.02),transparent)}
@@ -389,7 +389,8 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .card-title{font-size:23px;font-weight:700;letter-spacing:-0.5px;margin-bottom:12px;transition:color 0.3s}
 .project-card:hover .card-title{color:var(--card-accent,var(--p1))}
 .card-desc{font-size:13.5px;color:rgba(255,255,255,0.4);line-height:1.7;margin-bottom:20px}
-.card-highlights{display:grid;gap:9px;margin:0 0 20px;padding:0;list-style:none}.card-highlights li{font-size:13px;line-height:1.6;color:rgba(255,255,255,0.62);padding-left:18px;position:relative}.card-highlights li::before{content:"✦";position:absolute;left:0;color:var(--card-accent,var(--p1))}.card-highlights strong{color:rgba(255,255,255,0.88);font-weight:600}
+.card-role{font-size:13px;line-height:1.65;color:rgba(255,255,255,.78);margin:0 0 20px}.card-role strong{display:block;color:rgba(255,255,255,.92);font-size:10px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:3px}
+.card-highlights{display:grid;gap:9px;margin:0 0 20px;padding:0;list-style:none}.card-highlights li{font-size:13px;line-height:1.6;color:rgba(255,255,255,0.78);padding-left:18px;position:relative}.card-highlights li::before{content:"✦";position:absolute;left:0;color:var(--card-accent,var(--p1))}.card-highlights strong{color:rgba(255,255,255,0.88);font-weight:600}
 .card-tags{display:flex;flex-wrap:wrap;gap:6px}
 .card-tag{font-family:'Fragment Mono',monospace;font-size:9px;padding:4px 10px;border-radius:99px;border:1px solid rgba(255,255,255,0.08);color:rgba(255,255,255,0.3);letter-spacing:1px}
 .card-arrow{position:absolute;top:28px;right:28px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.04);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;color:rgba(255,255,255,0.3);transition:all 0.4s cubic-bezier(0.23,1,0.32,1)}
@@ -402,10 +403,10 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 
 
 /* Refined portfolio sections */
-.sector-card{min-height:118px;justify-content:center;gap:8px;border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015))}.sector-card strong{font-size:16px;letter-spacing:-.2px}.sector-card small{color:rgba(255,255,255,.58)}
+.sector-card{min-height:118px;justify-content:center;gap:8px;border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015))}.sector-card strong{font-size:16px;letter-spacing:-.2px}.sector-card small{color:rgba(255,255,255,.75)}
 .skill-row{grid-template-columns:170px 1fr;padding:24px 28px;border-radius:12px}.skill-row-name{color:rgba(255,255,255,.62)}
-.exp-timeline{gap:10px}.exp-card{border-radius:14px;background:linear-gradient(120deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}.exp-card-header{padding:26px 30px}.exp-period-text{color:rgba(255,255,255,.52)}.exp-card-body-inner p{color:rgba(255,255,255,.62)}
-.projects-grid{gap:14px}.project-card{border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}.card-label{color:var(--card-accent,var(--p1));letter-spacing:2px;line-height:1.6}.card-desc{color:rgba(255,255,255,.62)}.card-tag{color:rgba(255,255,255,.55)}.filter-btn{letter-spacing:.8px;color:rgba(255,255,255,.65)}
+.exp-timeline{gap:10px}.exp-card{border-radius:14px;background:linear-gradient(120deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}.exp-card-header{padding:26px 30px}.exp-period-text{color:rgba(255,255,255,.52)}.exp-card-body-inner p{color:rgba(255,255,255,.78)}
+.projects-grid{gap:14px}.project-card{border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}.card-label{color:var(--card-accent,var(--p1));letter-spacing:2px;line-height:1.6}.card-desc{color:rgba(255,255,255,.78)}.card-tag{color:rgba(255,255,255,.72)}.filter-btn{letter-spacing:.8px;color:rgba(255,255,255,.65)}
 @media(max-width:600px){.skill-row{grid-template-columns:1fr;gap:14px;padding:20px}.exp-card-header{padding:22px}.exp-card-body-inner{padding-left:22px;padding-right:22px}}
 
 /* NEARDEALS CASE STUDY */
@@ -415,7 +416,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 .case-title{font-size:clamp(32px,5vw,56px);font-weight:700;letter-spacing:-1.5px}
 .case-links{display:flex;gap:10px;flex-wrap:wrap}
 .case-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start;margin-bottom:56px}
-.case-copy p{font-size:15.5px;line-height:1.85;color:rgba(255,255,255,0.5);margin-bottom:20px}
+.case-copy p{font-size:15.5px;line-height:1.85;color:rgba(255,255,255,0.75);margin-bottom:20px}
 .case-copy h4{font-family:'Fragment Mono',monospace;font-size:11px;color:var(--p1);letter-spacing:2px;text-transform:uppercase;margin:28px 0 10px}
 .case-copy h4:first-child{margin-top:0}
 .case-visual{position:sticky;top:100px;border-radius:20px;overflow:hidden;border:1px solid var(--border);background:var(--glass);opacity:1}
@@ -436,7 +437,7 @@ section{padding:120px 40px;position:relative;z-index:2;max-width:1400px;margin:0
 }
 .case-feature{border:1px solid var(--border);border-radius:12px;padding:18px;background:rgba(255,255,255,0.02)}
 .case-feature-t{font-size:13.5px;font-weight:700;margin-bottom:6px}
-.case-feature-d{font-size:12.5px;color:rgba(255,255,255,0.4);line-height:1.6}
+.case-feature-d{font-size:12.5px;color:rgba(255,255,255,0.75);line-height:1.6}
 .stack-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 @media(max-width:900px){.case-grid{grid-template-columns:1fr}.case-visual{position:static;max-width:320px}}
 
@@ -967,10 +968,12 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Local Commerce · In Production</div>
       <div class="card-title">NearDeals</div>
       <div class="card-desc">Android app + backend for local shop &amp; dealer discovery — categories, catalog, and location/distance-based store experience for single dealers and chain dealers. Full case study below.</div>
+      <p class="card-role"><strong>My role</strong> Built React Native features and the product and catalog backend, including location-based discovery.</p>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Node.js</span><span class="card-tag">Express</span><span class="card-tag">MongoDB</span></div>
       <div class="card-links">
         <a href="/neardeals" class="card-link">↓ Full Case Study</a>
         <a href="https://play.google.com/store/apps/details?id=com.neardeals&pcampaignid=web_share" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
+        <a href="https://apps.apple.com/in/app/neardeals/id6800634236" target="_blank" rel="noopener" class="card-link">App Store</a>
       </div>
     </div>
 
@@ -979,6 +982,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Developer Tools · Open Source</div>
       <div class="card-title">OpenOTA</div>
       <div class="card-desc">Open-source over-the-air update system for React Native — release channels, rollback, and a developer-friendly deployment workflow.</div>
+      <p class="card-role"><strong>My role</strong> Created and maintain the release workflow, client SDK, channels, and rollback support.</p>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Node.js</span><span class="card-tag">Open Source</span></div>
       <div class="card-links">
         <a href="/openota" class="card-link">↓ Full Case Study</a>
@@ -991,6 +995,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Logistics · Mobile + Backend + Admin</div>
       <div class="card-title">Kalanabha</div>
       <div class="card-desc">End-to-end parcel delivery &amp; house-shifting platform — a React Native customer/driver app, a NestJS backend with PostgreSQL/PostGIS and Redis, and an admin ops dashboard. OTP-verified pickup/delivery, live GPS tracking, Razorpay payments, driver payouts, and dispute/insurance-claim workflows, deployed on a self-managed VPS.</div>
+      <p class="card-role"><strong>My role</strong> Built mobile and backend workflows, live tracking, payments, and the AAB release pipeline.</p>
       <ul class="card-highlights"><li><strong>CI/CD:</strong> automated pipeline to upload Android App Bundle (AAB) files.</li><li><strong>Operations:</strong> live tracking, payments, driver payouts, and claims.</li></ul>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">NestJS</span><span class="card-tag">PostgreSQL</span><span class="card-tag">Redis</span><span class="card-tag">Razorpay</span><span class="card-tag">CI/CD</span></div>
       <div class="card-links">
@@ -1003,6 +1008,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Healthcare · Hospital Management</div>
       <div class="card-title">Quantum Scalpel</div>
       <div class="card-desc">A multi-tenant hospital platform bringing clinical workflows, administration, payments, and AI services together behind one API gateway.</div>
+      <p class="card-role"><strong>My role</strong> Designed backend services and built tenant access, patient workflows, and integrations.</p>
       <ul class="card-highlights">
         <li><strong>Multi-tenant access control:</strong> hospital and branch isolation, multiple roles, and screen- and action-level permissions.</li>
         <li>Patient journey from scheduling and consultations to prescriptions, OTP-verified admissions, and bed allocation.</li>
@@ -1017,6 +1023,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Automotive · Dealer Analytics</div>
       <div class="card-title">Extrac</div>
       <div class="card-desc">Dealer management analytics platform connecting ASP.NET Web APIs to Oracle stored procedures for sales and exchange reporting.</div>
+      <p class="card-role"><strong>My role</strong> Built ASP.NET APIs and Oracle stored-procedure integrations for the analytics dashboard.</p>
       <ul class="card-highlights">
         <li><strong>24 business metrics across 10 time periods</strong>, with dealer, channel, geography, model, and fuel filters.</li>
         <li>Built typed POST request contracts and a configurable mapping layer for frontend-ready codes and labels.</li>
@@ -1029,6 +1036,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Field Operations · Live Tracking</div>
       <div class="card-title">TEGeo</div>
       <div class="card-desc">A field visit planning and tracking platform built as five independent services for authentication, organisation, visits, tracking, and notifications.</div>
+      <p class="card-role"><strong>My role</strong> Built backend services for visit planning, location tracking, alerts, and reporting.</p>
       <ul class="card-highlights">
         <li><strong>Role-based hierarchy:</strong> regional offices, branches, sangams, and executives with team-scoped management and approvals.</li>
         <li>Automatic check-in and check-out within 100 m, plus real-time alerts for route deviations and unexpected stops.</li>
@@ -1043,6 +1051,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Professional Networking · Mobile</div>
       <div class="card-title">HubbleMeet</div>
       <div class="card-desc">Professional networking app enabling one-to-one connections through QR-based digital business cards and 30–60 second pitch videos — real-time media handling on a React Native + Firebase stack.</div>
+      <p class="card-role"><strong>My role</strong> Implemented networking features including QR business cards, profile discovery, and video workflows.</p>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Redux</span><span class="card-tag">Node.js</span></div>
       <div class="card-links">
         <a href="https://play.google.com/store/apps/details?id=com.hubble.app" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
@@ -1055,6 +1064,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Healthcare · Mobile</div>
       <div class="card-title">Dandar Health</div>
       <div class="card-desc">All-in-one health companion app to book doctor appointments, consult online via video, and order medicines.</div>
+      <p class="card-role"><strong>My role</strong> Implemented appointment booking and online consultation features in the mobile app.</p>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Video SDK</span><span class="card-tag">Auth</span></div>
       <div class="card-links">
         <a href="https://play.google.com/store/apps/details?id=com.dandarpatient&hl=en_IN" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
@@ -1067,6 +1077,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Events · Mobile</div>
       <div class="card-title">My Bash Buddy</div>
       <div class="card-desc">A cross-platform companion app delivering a clean, polished user experience — built end-to-end and shipped to both Android &amp; iOS.</div>
+      <p class="card-role"><strong>My role</strong> Built and shipped the cross-platform mobile experience for Android and iOS.</p>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">Firebase</span><span class="card-tag">Expo</span></div>
       <div class="card-links">
         <a href="https://play.google.com/store/apps/details?id=com.thebashbuddyuser" target="_blank" rel="noopener" class="card-link">▶ Play Store</a>
@@ -1079,6 +1090,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">Transport · Mobile</div>
       <div class="card-title">Donor Driver App</div>
       <div class="card-desc">Logistics &amp; routing platform with real-time navigation for drivers.</div>
+      <p class="card-role"><strong>My role</strong> Worked on the React Native driver experience with Mapbox navigation and routing.</p>
       <div class="card-tags"><span class="card-tag">React Native</span><span class="card-tag">MapBox SDK</span><span class="card-tag">Expo</span></div>
     </div>
 
@@ -1087,6 +1099,7 @@ footer{padding:32px 40px;border-top:1px solid var(--border);display:flex;justify
       <div class="card-label">E-Commerce · Web</div>
       <div class="card-title">Divinescentss</div>
       <div class="card-desc">An e-commerce storefront for handmade &amp; DIY products with a clean, conversion-focused shopping experience.</div>
+      <p class="card-role"><strong>My role</strong> Built the React storefront for the handmade and DIY product experience.</p>
       <div class="card-tags"><span class="card-tag">React</span><span class="card-tag">Vercel</span></div>
       <div class="card-links">
         <a href="https://divinescentss.vercel.app/" target="_blank" rel="noopener" class="card-link">↗ Visit Site</a>
